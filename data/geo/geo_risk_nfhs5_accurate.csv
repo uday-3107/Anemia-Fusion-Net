@@ -1,0 +1,32 @@
+state,anemia_prevalence_pct,risk_bracket,risk_weight,data_source
+West Bengal,71.4,extreme,0.714,NFHS5_confirmed
+Gujarat,69.0,extreme,0.690,NFHS5_confirmed
+Tripura,67.2,extreme,0.672,NFHS5_confirmed
+Assam,65.9,extreme,0.659,NFHS5_confirmed
+Jharkhand,65.0,extreme,0.650,NFHS5_confirmed
+Bihar,63.5,extreme,0.635,NFHS5_confirmed
+Mizoram,34.8,low_moderate,0.348,NFHS5_confirmed
+Manipur,29.4,low_moderate,0.294,NFHS5_confirmed
+Nagaland,28.9,low_moderate,0.289,NFHS5_confirmed
+Kerala,36.3,low_moderate,0.363,NFHS5_confirmed
+Chhattisgarh,58.0,high,0.580,NFHS5_bracket_estimated
+Rajasthan,56.0,high,0.560,NFHS5_bracket_estimated
+Madhya Pradesh,55.0,high,0.550,NFHS5_bracket_estimated
+Haryana,54.0,high,0.540,NFHS5_bracket_estimated
+Uttar Pradesh,50.4,high,0.504,NFHS5_confirmed_approx
+Himachal Pradesh,54.0,high,0.540,NFHS5_bracket_estimated
+Punjab,53.0,high,0.530,NFHS5_bracket_estimated
+Uttarakhand,52.0,high,0.520,NFHS5_bracket_estimated
+Delhi,50.2,high,0.502,NFHS5_confirmed_approx
+Andhra Pradesh,49.0,moderate,0.490,NFHS5_confirmed_approx
+Telangana,47.0,moderate,0.470,NFHS5_confirmed_approx
+Tamil Nadu,45.0,moderate,0.450,NFHS5_confirmed_approx
+Odisha,63.0,extreme,0.630,NFHS5_confirmed_approx
+Maharashtra,45.7,moderate,0.457,NFHS5_confirmed_approx
+Karnataka,47.8,moderate,0.478,NFHS5_bracket_estimated
+Arunachal Pradesh,46.0,moderate,0.460,NFHS5_bracket_estimated
+Meghalaya,47.0,moderate,0.470,NFHS5_bracket_estimated
+Sikkim,42.0,moderate,0.420,NFHS5_bracket_estimated
+Goa,36.5,low_moderate,0.365,NFHS5_bracket_estimated
+Jammu and Kashmir,46.0,moderate,0.460,NFHS5_bracket_estimated
+Ladakh,65.0,extreme,0.650,NFHS5_confirmed_approx
